@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760">
+<rect width="1200" height="760" fill="#edf3f4"/>
+<rect x="28" y="28" width="1144" height="704" rx="18" fill="#f8fafb" stroke="#9eb4b9" stroke-width="3" stroke-dasharray="12 10"/>
+<g fill="none" stroke="#167c80" stroke-width="10" stroke-linejoin="round"><rect x="485" y="180" width="230" height="170" rx="12"/><circle cx="565" cy="237" r="23"/><path d="m505 330 75-65 45 38 32-24 38 51"/></g>
+<text x="600" y="450" text-anchor="middle" font-family="Arial,sans-serif" font-size="36" font-weight="700" fill="#13263d">Course completion certificate</text>
+<text x="600" y="510" text-anchor="middle" font-family="Arial,sans-serif" font-size="24" fill="#526a74">Add your verified online-course certificate</text>
+<text x="600" y="565" text-anchor="middle" font-family="Arial,sans-serif" font-size="20" fill="#667780">Replace the image src with your own file</text>
+</svg>
